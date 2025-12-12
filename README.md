@@ -1,7 +1,6 @@
 # 🏥 Hospital Operational Efficiency & Revenue Analysis
 
-![Hospital Dashboard Preview]
-"C:\Users\INTEL\Desktop\Hospital_Efficiency Analysis\Dashboard\Dashboard_Report.png"
+![Hospital Dashboard Preview](Dashboard_Visual.png)
 
 
 ## 📌 Project Overview
